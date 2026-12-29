@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://boondockingvanlife.com/sitemap.xml
+Sitemap: https://www.vanquishedtech.com/sitemap.xml
